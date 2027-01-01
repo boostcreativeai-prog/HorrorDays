@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T01:08",
+ "aggiornato": "2027-01-01T08:58",
  "fonte": [
   "Riepilogo_mensile_C1_10_2026.pdf",
   "Riepilogo_mensile_C1_11_2026.pdf"
@@ -9420,6 +9420,13 @@
   },
   {
    "t": "2027-01-01T01:08",
+   "auto": 3071,
+   "biglietti": 3071,
+   "persone": 9717,
+   "incasso": 116604
+  },
+  {
+   "t": "2027-01-01T08:58",
    "auto": 3071,
    "biglietti": 3071,
    "persone": 9717,
